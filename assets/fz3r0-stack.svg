@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="340" viewBox="0 0 880 340" role="img" aria-labelledby="t d">
+  <title id="t">Fz3r0 technical focus</title>
+  <desc id="d">Four areas. Networking and Wireless: routing and switching, network design, Ethernet IEEE 802.3, Wi-Fi IEEE 802.11, protocol analysis and troubleshooting. Cybersecurity: network and wireless security, offensive and defensive security, CTFs and hands-on labs. Linux and Systems: Linux, virtualization, systems and databases, infrastructure operations. Programming and Automation: Python, Bash, web (HTML, CSS, JavaScript) and network automation.</desc>
+  <rect x="0.5" y="0.5" width="879" height="339" rx="10" fill="#0b0d0c" stroke="#24302a"/>
+  <text x="28" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="16" font-weight="700" fill="#7dff6b" text-anchor="start">FZ3R0 // TECHNICAL FOCUS</text>
+  <text x="852" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="12" font-weight="400" fill="#7f8a85" text-anchor="end">network engineering / security / systems</text>
+  <line x1="28" y1="52" x2="852" y2="52" stroke="#1d2722"/>
+  <rect x="24.5" y="64.5" width="407" height="119" rx="6" fill="#111614" stroke="#22302a"/>
+  <rect x="24" y="64" width="4" height="120" rx="2" fill="#7dff6b"/>
+  <text x="44" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="14" font-weight="700" fill="#7dff6b" text-anchor="start">NETWORKING &amp; WIRELESS</text>
+  <text x="44" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="13" font-weight="700" fill="#7dff6b" text-anchor="start">&gt;</text>
+  <text x="60" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="13" font-weight="400" fill="#d9e4de" text-anchor="start">Routing &amp; switching / Network design</text>
+  <text x="44" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="13" font-weight="700" fill="#7dff6b" text-anchor="start">&gt;</text>
+  <text x="60" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="13" font-weight="400" fill="#d9e4de" text-anchor="start">Ethernet (IEEE 802.3) / Wi-Fi (IEEE 802.11)</text>
+  <text x="44" y="162" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="13" font-weight="700" fill="#7dff6b" text-anchor="start">&gt;</text>
+  <text x="60" y="162" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="13" font-weight="400" fill="#d9e4de" text-anchor="start">Protocol analysis / Troubleshooting</text>
+  <rect x="448.5" y="64.5" width="407" height="119" rx="6" fill="#111614" stroke="#22302a"/>
+  <rect x="448" y="64" width="4" height="120" rx="2" fill="#ff4f8b"/>
+  <text x="468" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="14" font-weight="700" fill="#ff4f8b" text-anchor="start">CYBERSECURITY</text>
+  <text x="468" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="13" font-weight="700" fill="#ff4f8b" text-anchor="start">&gt;</text>
+  <text x="484" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="13" font-weight="400" fill="#d9e4de" text-anchor="start">Network &amp; wireless security</text>
+  <text x="468" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="13" font-weight="700" fill="#ff4f8b" text-anchor="start">&gt;</text>
+  <text x="484" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="13" font-weight="400" fill="#d9e4de" text-anchor="start">Offensive &amp; defensive security</text>
+  <text x="468" y="162" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="13" font-weight="700" fill="#ff4f8b" text-anchor="start">&gt;</text>
+  <text x="484" y="162" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="13" font-weight="400" fill="#d9e4de" text-anchor="start">CTFs &amp; hands-on labs</text>
+  <rect x="24.5" y="198.5" width="407" height="117" rx="6" fill="#111614" stroke="#22302a"/>
+  <rect x="24" y="198" width="4" height="118" rx="2" fill="#3fd0c0"/>
+  <text x="44" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="14" font-weight="700" fill="#3fd0c0" text-anchor="start">LINUX &amp; SYSTEMS</text>
+  <text x="44" y="252" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="13" font-weight="700" fill="#3fd0c0" text-anchor="start">&gt;</text>
+  <text x="60" y="252" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="13" font-weight="400" fill="#d9e4de" text-anchor="start">Linux / Virtualization</text>
+  <text x="44" y="274" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="13" font-weight="700" fill="#3fd0c0" text-anchor="start">&gt;</text>
+  <text x="60" y="274" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="13" font-weight="400" fill="#d9e4de" text-anchor="start">Systems &amp; databases</text>
+  <text x="44" y="296" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="13" font-weight="700" fill="#3fd0c0" text-anchor="start">&gt;</text>
+  <text x="60" y="296" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="13" font-weight="400" fill="#d9e4de" text-anchor="start">Infrastructure operations</text>
+  <rect x="448.5" y="198.5" width="407" height="117" rx="6" fill="#111614" stroke="#22302a"/>
+  <rect x="448" y="198" width="4" height="118" rx="2" fill="#b48cff"/>
+  <text x="468" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="14" font-weight="700" fill="#b48cff" text-anchor="start">PROGRAMMING &amp; AUTOMATION</text>
+  <text x="468" y="252" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="13" font-weight="700" fill="#b48cff" text-anchor="start">&gt;</text>
+  <text x="484" y="252" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="13" font-weight="400" fill="#d9e4de" text-anchor="start">Python / Bash</text>
+  <text x="468" y="274" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="13" font-weight="700" fill="#b48cff" text-anchor="start">&gt;</text>
+  <text x="484" y="274" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="13" font-weight="400" fill="#d9e4de" text-anchor="start">Web: HTML, CSS, JavaScript</text>
+  <text x="468" y="296" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="13" font-weight="700" fill="#b48cff" text-anchor="start">&gt;</text>
+  <text x="484" y="296" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, monospace" font-size="13" font-weight="400" fill="#d9e4de" text-anchor="start">Network automation</text>
+</svg>
